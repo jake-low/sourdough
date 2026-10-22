@@ -20,7 +20,22 @@ These goals come with some trade-offs:
 
 ## Getting started
 
-There is currently no hosted service providing Sourdough tiles, so you'll need to generate and serve them yourself. For a state or small country, you can probably generate tiles on your own computer in just a few minutes. If you're building tiles for the whole planet, it'll take several hours, and you'll need >1TB of SSD storage and >64GB of RAM, so you may want to rent a virtual machine from your favorite cloud provider. See [USAGE.md](./USAGE.md) for detailed guidance.
+The easiest way to try Sourdough tiles is using the [OpenStreetMap US Tileservice](https://tiles.openstreetmap.us/vector/sourdough/), which offers free tiles for low volume noncommerical use. See the [usage policy](https://tiles.openstreetmap.us/usage-policy/) for details.
+
+To use this tile source in a stylesheet, use the following code snippet:
+
+```json
+  "sources": {
+    "sourdough": {
+      "type": "vector",
+      "url": "https://tiles.openstreetmap.us/vector/sourdough.json"
+    }
+  }
+```
+
+## Building your own tiles
+
+You can run Sourdough yourself to produce a tileset in [PMTiles](https://github.com/protomaps/PMTiles) format which you can host on your own server. For a state or small country, you can probably generate tiles on your own computer in just a few minutes. If you're building tiles for the whole planet, it'll take several hours, and you'll need >1TB of SSD storage and >64GB of RAM, so you may want to rent a virtual machine from your favorite cloud provider. See [USAGE.md](./USAGE.md) for detailed guidance.
 
 As a quick overview, here's how to build tiles for a small region:
 
